@@ -1,0 +1,23 @@
+{
+  "manifest_version": 2,
+  "name": "YouTube Zoom Scroll",
+  "version": "1.0",
+  "description": "Dá zoom em vídeos do YouTube usando o scroll do mouse.",
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "yt-zoom-scroll@example.com"
+    }
+  }
+}
